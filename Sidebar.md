@@ -1,0 +1,2 @@
+**FAQ**
+* [[About lettuce]]
