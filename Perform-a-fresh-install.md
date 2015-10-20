@@ -3,12 +3,13 @@ In case you have a problem with the application on your specific system only, th
 
 ## 1. Remove all config files
 
+* Close Snaz if it is running !
 * Config file are located in the folder `JimsApps` inside `C:\Users\YOUR_USERNAME\AppData\Local`. Remove the folder `JimsApps` to erase all config files.
 
 
 ## 2. Uninstall installed version
 
-* Uninstall the currently installed Snaz from your system. You can do this by uninstalling Snaz from the `Programs and Features` window from windows or execute the unins000.exe executable file inside the current Snaz installed directory. *(Closing Snaz if its running is a good idea)*
+* Uninstall the currently installed Snaz from your system. You can do this by uninstalling Snaz from the `Programs and Features` window from windows or execute the unins000.exe executable file inside the current Snaz installed directory.
 
 ## 2. Installing the latest release
 
