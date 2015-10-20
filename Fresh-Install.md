@@ -1,0 +1,1 @@
+Add these lines to file pom.xml:
