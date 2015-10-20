@@ -1,2 +1,2 @@
-**FAQ**
-* [[About lettuce]]
+**Installing**
+* [[Fresh Install]]
