@@ -4,7 +4,7 @@ In case you have a problem with the application on your specific system only, th
 ## 1. Remove all config files
 
 * Close Snaz if it is running !
-* Config file are located in the folder `JimsApps` inside `C:\Users\YOUR_USERNAME\AppData\Local`. Remove the folder `JimsApps` to erase all config files.
+* Config files are located in the folder `JimsApps` inside `C:\Users\YOUR_USERNAME\AppData\Local`. Remove the folder `JimsApps` to erase all config files.
 
 
 ## 2. Uninstall installed version
