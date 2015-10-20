@@ -16,4 +16,5 @@ In case you have a problem with the application on your specific system only, th
 * Latest Snaz version can be downloaded [here](http://jimmyappelt.be/download/snaz)
 
 
+
 Great, you have a clean installation now :star2: 
