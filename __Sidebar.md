@@ -1,2 +1,2 @@
 **Installing**
-* [[Fresh Install]]
+* [[Perform a fresh install]]
