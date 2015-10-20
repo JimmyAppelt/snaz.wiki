@@ -1,4 +1,4 @@
-Next steps are required to have a complete fresh installation when you previous installed Snaz and would like to have a complete fresh start. In case you have a problem with the application on your specific system only, then these steps are a good idea.
+In case you have a problem with the application on your specific system only, then these steps are a good idea. The next few steps are required to have a complete fresh installation when you previous installed Snaz and would like to have a complete fresh start.
 
 
 ## 1. Remove all config files
