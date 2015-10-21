@@ -5,6 +5,7 @@ In case you have a problem with the application on your specific system only, th
 
 * Close Snaz if it is running !
 * Uninstall the currently installed Snaz from your system. You can do this by uninstalling Snaz from the `Programs and Features` window from windows or execute the `unins000.exe` executable file inside the current Snaz installed directory.
+* Do a double check and make sure all folders/files are deleted on your HDD
 
 ## 2. Remove all config files
 
