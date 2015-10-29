@@ -1,1 +1,1 @@
-* [Solving warning or errors](https://github.com/JimmyAppelt/Snaz/wiki/Solving-warning-or-errors-with-System-Info)
+* [Solving warning or error](https://github.com/JimmyAppelt/Snaz/wiki/Solving-warning-or-error-within-System-Info)
