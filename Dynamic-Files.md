@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. [Examples of dynamic file link paths](https://github.com/JimmyAppelt/Snaz/wiki/Dynamic-Files/_edit#examples-of-dynamic-file-link-paths)
+1. [Examples of dynamic file link paths](https://github.com/JimmyAppelt/Snaz/wiki/Dynamic-Files#examples-of-dynamic-file-link-paths)
 
 ### Examples of dynamic file link paths
 
