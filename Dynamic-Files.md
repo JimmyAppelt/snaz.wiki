@@ -18,7 +18,7 @@
 
 `http://jimmyappelt.be/hosted/twitch/status_direct.php?channel=YOURCHANNEL`
 
-> returns the status name (always)
+> returns the status (always)
 
 `http://jimmyappelt.be/hosted/twitch/viewers.php?channel=YOURCHANNEL`
 
