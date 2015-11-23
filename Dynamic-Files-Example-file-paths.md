@@ -47,3 +47,5 @@
 `http://jimmyappelt.be/hosted/twitch/average_fps.php?channel=YOURCHANNEL`
 
 > returns average fps (when online)
+
+All these files are just examples of what can be achieved ... possibilities are endless as u can imagine.
