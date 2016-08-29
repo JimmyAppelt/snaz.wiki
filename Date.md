@@ -3,7 +3,7 @@
 1. [Available format codes]()
 2. [Format examples]()
 
-### Available format codes
+### 1. Available format codes
 
 Date format | Outputs
 ------------ | -------------
@@ -16,7 +16,7 @@ Code | Outputs
 ------------ | -------------
 $date | date
 
-### Format examples
+### 2. Format examples
 
 Example format | Live output
 ------------ | -------------
