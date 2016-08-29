@@ -1,0 +1,24 @@
+# Table of Contents
+
+1. [Available format codes]()
+2. [Format examples]()
+
+### Available format codes
+
+Code | Outputs
+------------ | -------------
+$h | hours
+$m | minutes 
+$s | seconds
+$tt | AM/PM  
+
+(For $tt to work > enable `Times in Am/Pm($tt)` in the Time module)
+
+### Format examples
+
+Example format | Live output
+------------ | -------------
+$h:$m:$s | 16:15:35
+$h:$m | 16:15 
+$h:$m:$s $tt | 04:15:35 PM 
+$h:$m $tt | 04:15 PM
