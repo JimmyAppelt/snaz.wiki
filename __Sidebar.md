@@ -16,4 +16,4 @@
 * [[How to perform a fresh installation]]
 
 **FAQ**
-* [FAQ - Coming soon](https://github.com/JimmyAppelt/Snaz/wiki/Frequently-asked-questions)
+* [FAQ - Coming soon](https://github.com/JimmyAppelt/Snaz/wiki/FAQ)
