@@ -9,7 +9,7 @@
 * [Chrono Up](https://github.com/JimmyAppelt/Snaz/wiki/Chrono-Up)
 * [Twitch](https://github.com/JimmyAppelt/Snaz/wiki/Twitch)
 * [System Info](https://github.com/JimmyAppelt/Snaz/wiki/System-info)
-* [Dynamic Files](https://github.com/JimmyAppelt/Snaz/wiki/Dynamic-Files)
+* [Dynamic Files - Coming soon](https://github.com/JimmyAppelt/Snaz/wiki/Dynamic-Files)
 * [Playing Now](https://github.com/JimmyAppelt/Snaz/wiki/Playing-Now)
 
 **Installation**
