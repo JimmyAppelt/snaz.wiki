@@ -2,6 +2,7 @@
 * [Time](https://github.com/JimmyAppelt/Snaz/wiki/Time)
 * [Date](https://github.com/JimmyAppelt/Snaz/wiki/Date)
 * [Countdown](https://github.com/JimmyAppelt/Snaz/wiki/Countdown)
+* [Chrono Up](https://github.com/JimmyAppelt/Snaz/wiki/Chrono-Up)
 * [System Info](https://github.com/JimmyAppelt/Snaz/wiki/System-info)
 * [Dynamic Files](https://github.com/JimmyAppelt/Snaz/wiki/Dynamic-Files)
 * [Playing Now](https://github.com/JimmyAppelt/Snaz/wiki/Playing-Now)
