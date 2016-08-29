@@ -3,7 +3,7 @@
 * [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Time#available-format-codes)
 * [Format examples](https://github.com/JimmyAppelt/Snaz/wiki/Time#format-examples)
 
-### Available format codes
+## Available format codes
 
 Code | Outputs
 ------------ | -------------
@@ -14,7 +14,7 @@ $tt | AM/PM
 
 (For $tt to work > enable `Times in Am/Pm($tt)` in the Time module)
 
-### Format examples
+## Format examples
 
 Example format | Live output
 ------------ | -------------
