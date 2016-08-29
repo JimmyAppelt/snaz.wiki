@@ -1,9 +1,9 @@
 # Table of Contents
 
-1. [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Countdown#available-format-codes)
-2. [Format examples](https://github.com/JimmyAppelt/Snaz/wiki/Countdown#format-examples)
+1. [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Countdown#1-available-format-codes)
+2. [Format examples](https://github.com/JimmyAppelt/Snaz/wiki/Countdown#2-format-examples)
 
-### Available format codes
+### 1. Available format codes
 
 Code | Outputs
 ------------ | -------------
@@ -13,7 +13,7 @@ $m | minutes
 $s | seconds 
 $totalminutes | total amount of minutes   
 
-### Format examples
+### 2. Format examples
 
 Example format | Live output
 ------------ | -------------
