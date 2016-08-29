@@ -1,7 +1,7 @@
 # Table of Contents
 
-* [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Countdown#1-available-format-codes)
-* [Format examples](https://github.com/JimmyAppelt/Snaz/wiki/Countdown#2-format-examples)
+* [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Countdown#available-format-codes)
+* [Format examples](https://github.com/JimmyAppelt/Snaz/wiki/Countdown#format-examples)
 
 ## Available format codes
 
