@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Date#available-format-codes)
-* [Format examples](https://github.com/JimmyAppelt/Snaz/wiki/Date#-format-examples)
+* [Format examples](https://github.com/JimmyAppelt/Snaz/wiki/Date#format-examples)
 
 ## Available format codes
 
