@@ -7,6 +7,7 @@
 * [Countdown](https://github.com/JimmyAppelt/Snaz/wiki/Countdown)
 * [Chrono Down](https://github.com/JimmyAppelt/Snaz/wiki/Chrono-Down)
 * [Chrono Up](https://github.com/JimmyAppelt/Snaz/wiki/Chrono-Up)
+* [Twitch](https://github.com/JimmyAppelt/Snaz/wiki/Twitch)
 * [System Info](https://github.com/JimmyAppelt/Snaz/wiki/System-info)
 * [Dynamic Files](https://github.com/JimmyAppelt/Snaz/wiki/Dynamic-Files)
 * [Playing Now](https://github.com/JimmyAppelt/Snaz/wiki/Playing-Now)
