@@ -1,8 +1,8 @@
 # Table of Contents
 
-* [Available format codes]()  
-* [Format examples]()  
-* [Specific notes]()  
+* [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Winamp#available-format-codes)  
+* [Format examples](https://github.com/JimmyAppelt/Snaz/wiki/Winamp#format-examples)  
+* [Specific notes](https://github.com/JimmyAppelt/Snaz/wiki/Winamp#specific-notes)  
 
 ### Available format codes
 
