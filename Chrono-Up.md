@@ -10,6 +10,8 @@ Code | Outputs
 $h | hours
 $m | minutes 
 $s | seconds
+$s | seconds
+$totalminutes | total minutes
 
 ### 2. Format examples
 
@@ -17,5 +19,6 @@ Example format | Live output
 ------------ | -------------
 $h:$m | 10:15 
 $h:$m:$s | 10:15:35
+$totalminutes:$s | 25:35 *(Will count hours and minutes together 10:15:35 will be 25 minutes)*
 Going live in: $h:$m:$s | Going live in: 10:15:35
 $h foo $m minutes $s seconds| 10 foo 15 minutes 35 seconds
