@@ -8,9 +8,9 @@
 
 Code | Outputs
 ------------ | -------------
-$artist | days
-$song | hours
-$album | minutes   
+$artist | artist name
+$song | song name
+$album | album name   
 
 ### Format examples
 
@@ -23,3 +23,4 @@ $artist - foo - '$song' | Faith No More - foo - 'Easy'
 
 ### Specific notes
 
+Album and album art are queried from online database.
