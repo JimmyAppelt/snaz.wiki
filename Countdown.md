@@ -6,8 +6,11 @@
 ### Available format codes
 
 `$d` outputs `days`
+
 `$h` outputs `hours`
+
 `$m` outputs `minutes`
+
 `$s` outputs `seconds`
 
 ### Which is the Custom Capture window title for Foobar2000 ?
