@@ -1,7 +1,7 @@
 # Table of Contents
 
-* [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Time#1-available-format-codes)
-* [Format examples](https://github.com/JimmyAppelt/Snaz/wiki/Time#2-format-examples)
+* [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Time#available-format-codes)
+* [Format examples](https://github.com/JimmyAppelt/Snaz/wiki/Time#format-examples)
 
 ### Available format codes
 
