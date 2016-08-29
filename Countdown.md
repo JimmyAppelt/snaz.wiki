@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Countdown#which-is-the-default-window-title-notation-of-foobar2000-)
+1. [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Countdown#available-format-codes)
 2. [Which is the Custom Capture window title for Foobar2000 ?](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#which-is-the-custom-capture-window-title-for-foobar2000-)
 
 ### Available format codes
