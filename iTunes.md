@@ -23,4 +23,4 @@ $artist - foo - '$song' | Faith No More - foo - 'Easy'
 
 ### Specific notes
 
-Album and album art are received trough iTunes, meaning the both are coming from the player itself.
+Album and album art are received trough iTunes, meaning they both are coming straight from the player itself.
