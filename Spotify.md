@@ -23,4 +23,4 @@ $artist - foo - '$song' | Faith No More - foo - 'Easy'
 
 ### Specific notes
 
-Album and album art are queried from online database.
+* Album and album art are queried from online database.
