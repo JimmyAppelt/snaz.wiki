@@ -24,7 +24,7 @@ Foo: $viewers | Foo: 1423
 ### Custom game
 The file where you can add predefined game names can be found in `~/Data/games-custom.json`
 
-File contents:
+Original file contents:
 
 ```json
 {
