@@ -12,15 +12,12 @@
 
 ### Format examples
 
-```php
-$d $h $m $s : days hours minutes seconds  
+```php 
 $h hour $m minutes  $s seconds > 1 hour 15 minutes 35 seconds  
 $hh $mm $ss > 1h 15m 35s  
 $h:$m:$s > 1:15:35  
 $h:$m > 1:15  
   
-$totalminutes > 1:30:00 will be 90 minutes  
-  
-$ms > milliseconds  
+$totalminutes > 1:30:00 will be shown as total minutes (90)  
 ```
 The Custom Capture notation `%title% '♫' %artist% '♫' %track artist%  '♫' %albumartist%`
