@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. [Available format codes]()
+1. [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Date#1-available-format-codes)
 2. [Format examples]()
 
 ### 1. Available format codes
