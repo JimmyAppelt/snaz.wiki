@@ -27,4 +27,4 @@ Upload: $UPLOAD | Upload: 12.9 Kbps
 
 ### Specific notes
 
-* None
+* These format codes can be easily added with the `+` button next to each info textbox
