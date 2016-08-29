@@ -1,9 +1,33 @@
 # Table of Contents
 
-1. [Which is the default window title notation of Foobar2000 ?](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#which-is-the-default-window-title-notation-of-foobar2000-)
-2. [Which is the Custom Capture window title for Foobar2000 ?](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#which-is-the-custom-capture-window-title-for-foobar2000-)
-3. [Why would i need to use Custom Capture ?](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#why-would-i-need-to-use-custom-capture-)
-4. [I don't get album data for a specific song, hows that ?](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#i-dont-get-album-data-for-a-specific-song-hows-that-)
+* [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#available-format-codes)  
+* [Format examples](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#format-examples)  
+* [Specific notes](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#specific-notes)  
+* [Which is the default window title notation of Foobar2000 ?](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#which-is-the-default-window-title-notation-of-foobar2000-)
+* [Which is the Custom Capture window title for Foobar2000 ?](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#which-is-the-custom-capture-window-title-for-foobar2000-)
+* [Why would i need to use Custom Capture ?](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#why-would-i-need-to-use-custom-capture-)
+* [I don't get album data for a specific song, hows that ?](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#i-dont-get-album-data-for-a-specific-song-hows-that-)
+
+### Available format codes
+
+Code | Outputs
+------------ | -------------
+$artist | artist name
+$song | song name
+$album | album name   
+
+### Format examples
+
+Example format | Live output
+------------ | -------------
+$artist - '$song' | Faith No More - 'Easy'
+Artist: $artist Song: $song | Artist: Faith No More Song: Easy
+$artist - '$song' - $album | Faith No More - 'Easy' - Angel Dust
+$artist - foo - '$song' | Faith No More - foo - 'Easy'
+
+### Specific notes
+
+* Album and album art are queried from online database.
 
 ### Which is the default window title notation of Foobar2000 ?
 
