@@ -10,6 +10,17 @@
 `$m` outputs `minutes`  
 `$s` outputs `seconds`  
 
-### Which is the Custom Capture window title for Foobar2000 ?
+### Format examples
 
+```php
+$d $h $m $s : days hours minutes seconds  
+$h hour $m minutes  $s seconds > 1 hour 15 minutes 35 seconds  
+$hh $mm $ss > 1h 15m 35s  
+$h:$m:$s > 1:15:35  
+$h:$m > 1:15  
+  
+$totalminutes > 1:30:00 will be 90 minutes  
+  
+$ms > milliseconds  
+```
 The Custom Capture notation `%title% '♫' %artist% '♫' %track artist%  '♫' %albumartist%`
