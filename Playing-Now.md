@@ -1,2 +1,5 @@
 * [Spotify](#)
 * [Foobar2000](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000)
+* [Winamp](#)
+* [iTunes](#)
+* [VLC media player](#)
