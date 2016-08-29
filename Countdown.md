@@ -9,6 +9,7 @@
 `$h` outputs `hours`  
 `$m` outputs `minutes`  
 `$s` outputs `seconds`  
+`$totalminutes` outputs `total amount of minutes`  
 
 ### Format examples
 
