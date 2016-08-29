@@ -35,7 +35,7 @@ File contents:
 }
 ```
 
-You can you're predefined game title like so:
+You can change or add you're predefined game title like so:
 
 ```json
 {
