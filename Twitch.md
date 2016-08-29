@@ -35,6 +35,18 @@ File contents:
 }
 ```
 
+You can you're predefined game title like so:
+
+```json
+{
+  "Games": {
+    "1": "My game title 1",
+    "2": "My game title 2",
+    "3": "My game title 3"      
+  }
+}
+```
+
 # Specific notes
 
 * It's recommended to set the request time to 60 seconds or higher 
