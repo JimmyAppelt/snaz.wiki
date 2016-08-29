@@ -1,8 +1,8 @@
 # Table of Contents
 
-[Available format codes]()  
-[Format examples]()  
-[Specific notes]()  
+* [Available format codes]()  
+* [Format examples]()  
+* [Specific notes]()  
 
 ### Available format codes
 
