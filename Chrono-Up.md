@@ -1,7 +1,7 @@
 # Table of Contents
 
-1. [Available format codes]()
-2. [Format examples]()
+1. [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Chrono-Up#1-available-format-codes)
+2. [Format examples](https://github.com/JimmyAppelt/Snaz/wiki/Chrono-Up#2-format-examples)
 
 ### 1. Available format codes
 
