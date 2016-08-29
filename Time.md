@@ -3,7 +3,7 @@
 1. [Available format codes]()
 2. [Format examples]()
 
-### Available format codes
+### 1. Available format codes
 
 Code | Outputs
 ------------ | -------------
@@ -14,7 +14,7 @@ $tt | AM/PM
 
 (For $tt to work > enable `Times in Am/Pm($tt)` in the Time module)
 
-### Format examples
+### 2. Format examples
 
 Example format | Live output
 ------------ | -------------
