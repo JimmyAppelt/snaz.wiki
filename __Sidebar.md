@@ -2,6 +2,7 @@
 * [[How to perform a fresh installation]]
 
 **Getting Started**
+* [Countdown](https://github.com/JimmyAppelt/Snaz/wiki/Countdown-Module)
 * [System Info](https://github.com/JimmyAppelt/Snaz/wiki/System-info)
 * [Dynamic Files](https://github.com/JimmyAppelt/Snaz/wiki/Dynamic-Files)
 * [Playing Now](https://github.com/JimmyAppelt/Snaz/wiki/Playing-Now)
