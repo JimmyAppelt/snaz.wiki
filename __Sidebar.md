@@ -2,6 +2,7 @@
 * [[How to perform a fresh installation]]
 
 **Getting Started**
+* [Time](https://github.com/JimmyAppelt/Snaz/wiki/Time)
 * [Countdown](https://github.com/JimmyAppelt/Snaz/wiki/Countdown)
 * [System Info](https://github.com/JimmyAppelt/Snaz/wiki/System-info)
 * [Dynamic Files](https://github.com/JimmyAppelt/Snaz/wiki/Dynamic-Files)
