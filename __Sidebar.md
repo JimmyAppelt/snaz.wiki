@@ -1,5 +1,5 @@
 **Wiki home**
-* [Wiki](https://github.com/JimmyAppelt/Snaz/wiki)
+* [Wiki startpage](https://github.com/JimmyAppelt/Snaz/wiki)
 
 **Getting Started**
 * [Time](https://github.com/JimmyAppelt/Snaz/wiki/Time)
