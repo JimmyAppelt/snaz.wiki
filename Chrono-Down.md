@@ -15,8 +15,7 @@ $s | seconds
 
 Example format | Live output
 ------------ | -------------
-$h:$m | 1:15
-$h:$m:$s | 1:15:35
-$hh $mm $ss | 1h 15m 35s
-$dd $hh $mm $ss | 2d 1h 15m 35s
-$h hour $m minutes  $s seconds | 1 hour 15 minutes 35 seconds
+$h:$m | 10:15 
+$h:$m:$s | 10:15:35
+Going live in: $h:$m:$s | Going live in: 10:15:35
+$h foo $m minutes $s seconds| 10 foo 15 minutes 35 seconds
