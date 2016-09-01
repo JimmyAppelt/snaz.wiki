@@ -3,7 +3,8 @@
 * [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Twitch#available-format-codes)
 * [Format examples](https://github.com/JimmyAppelt/Snaz/wiki/Twitch#format-examples)
 * [Change - Game / Status](https://github.com/JimmyAppelt/Snaz/wiki/Twitch#change---game--status)
-* [Specific notes](https://github.com/JimmyAppelt/Snaz/wiki/Twitch#specific-notes) 
+* [Specific notes](Twitch#specific-notes)
+* [Specific notes](https://github.com/JimmyAppelt/Snaz/wiki/Twitch#specific-notes)  
 
 # Available format codes
 
