@@ -4,7 +4,7 @@
 * [Format examples](Twitch#format-examples)
 * [Change - Game / Status](Twitch#change---game--status)
 * [Specific notes](Twitch#specific-notes)
-* [How do i authenticate](Twitch#specific-notes)  
+* [Authenticate](Twitch#authenticate)  
 
 # Available format codes
 
