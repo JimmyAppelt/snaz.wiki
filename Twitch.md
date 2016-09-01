@@ -54,6 +54,8 @@ You can change or add you're predefined game title like so:
 
 # Authenticate
 
+* File > Settings > Twitch
+
 ![Authenticate](https://i.gyazo.com/62ac9036d9442da51c2e85002e322615.png)
 
 1. press the `Get Code` button *(a browser window will open to login in you're twitch account if you didn't already done so)*
