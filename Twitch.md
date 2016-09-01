@@ -57,10 +57,9 @@ You can change or add you're predefined game title like so:
 ![Authenticate](https://i.gyazo.com/62ac9036d9442da51c2e85002e322615.png)
 
 1. press the `Get Code` button *(a browser window will open to login in you're twitch account if you didn't already done so)*
-2. you wil be given a token *(once you confirmed authorization for snaz)*
-3. paste the token into the `Redeem token` textbox
-4. press the `Authorize` button
-5. press `Save`
+2. you wil be given a token *(once you confirmed authorization for snaz)*, paste the token into the `Redeem token` textbox
+3. press the `Authorize` button
+4. press `Save`
 
 
 
