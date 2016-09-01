@@ -1,1 +1,0 @@
-![Discord](https://discordapp.com/api/guilds/116201059881320450/widget.png?style=banner2)
