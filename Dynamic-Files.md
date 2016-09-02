@@ -1,5 +1,3 @@
-**Note: This is an intermediate feature !**
-
 # Table of Contents
 
 * [Signature](Dynamic-Files#signature)
