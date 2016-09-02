@@ -18,6 +18,7 @@ Example format | Live output
 ------------ | -------------
 $viewers | 1423
 Viewers: $viewers | Viewers: 1423 
+$viewers viewing now | 1423 viewers viewing now
 Foo: $viewers | Foo: 1423 
 
 # Change - Game / Status
