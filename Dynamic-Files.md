@@ -70,5 +70,5 @@ Response:
 ### Specific notes
 
 * Files can be any `http://` or `https://` call, as long as it returns text or an image link
-* Possibilities are endless and up to you
+* Possibilities are endless and up to you, since this module acts as a plugin hoster to write text- and image files for you
 * On our Discord we have a complete pre-written dynamics files pack available for you to download
