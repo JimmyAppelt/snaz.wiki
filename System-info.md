@@ -1,8 +1,8 @@
 # Table of Contents
 
-* [Available format codes]()  
-* [Format examples]()  
-* [Specific notes]()  
+* [Available format codes](System-info#available-format-codes)  
+* [Format examples](System-info#format-examples)  
+* [Specific notes](System-info#specific-notes)  
 * [Solving warning or error](https://github.com/JimmyAppelt/Snaz/wiki/Solving-warning-or-error-within-System-Info)
 
 ### Available format codes
