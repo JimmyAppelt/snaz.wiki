@@ -1,9 +1,9 @@
 # Table of Contents
 
-* [Where do i put bugs and requests?]()
-* [How can i donate to the Snaz project?]()
-* [What do i do if my text files are not updating?]()
-* [Where do you recommend installing Snaz?]()
+* [Where do i put bugs and requests?](FAQ#where-do-i-put-bugs-and-requests)
+* [How can i donate to the Snaz project?](FAQ#how-can-i-donate-to-the-snaz-project)
+* [What do i do if my text files are not updating?](FAQ#what-do-i-do-if-my-text-files-are-not-updating)
+* [Where do you recommend installing Snaz?](FAQ#where-do-you-recommend-installing-snaz)
 
 ## Where do i put bugs and requests?
 
