@@ -23,7 +23,7 @@ Status | report updates, completed, failed statuses
 * A file that we will call `Game`
 * Type = Text
 * A `game_direct.php` file that is on a server with the next contents. In this case we will add 
-`?channel=XXX` to the path. Where `XXX` will be the channel name you want the data from.
+an extra value `?channel=XXX` to the path. Where `XXX` will be the channel name you want the data from.
 
 ```php
 <?php
