@@ -2,12 +2,11 @@
 
 1. [Cannot Load Counter Name data because an invalid index was read from the registry](Solving-warning-or-error-within-System-Info#cannot-load-counter-name-data-because-an-invalid-index-was-read-from-the-registry)
 
-<div id='id-section1'/>
-### Cannot Load Counter Name data because an invalid index was read from the registry
+## Cannot Load Counter Name data because an invalid index was read from the registry
 
 This issue comes up in cases when one or more performance counters on your system are corrupted.
 
-##### Rebuild all performance counters:
+### Rebuild all performance counters:
 
 * Open command prompt (with Admin privileges)
 * Run command: `lodctr /R`
