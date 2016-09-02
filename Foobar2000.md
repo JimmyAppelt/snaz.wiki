@@ -1,11 +1,11 @@
 # Table of Contents
 
-* [Available format codes](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#available-format-codes)  
-* [Format examples](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#format-examples)  
-* [Specific notes](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#specific-notes)  
-* [Which is the default window title notation of Foobar2000 ?](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#which-is-the-default-window-title-notation-of-foobar2000-)
-* [Which is the Custom Capture window title for Foobar2000 ?](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#which-is-the-custom-capture-window-title-for-foobar2000-)
-* [Why would i need to use Custom Capture ?](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000#why-would-i-need-to-use-custom-capture-)
+* [Available format codes](Foobar2000#available-format-codes)  
+* [Format examples](Foobar2000#format-examples)  
+* [Specific notes](Foobar2000#specific-notes)  
+* [Which is the default window title notation of Foobar2000 ?](Foobar2000#which-is-the-default-window-title-notation-of-foobar2000-)
+* [Which is the Custom Capture window title for Foobar2000 ?](Foobar2000#which-is-the-custom-capture-window-title-for-foobar2000-)
+* [Why would i need to use Custom Capture ?](Foobar2000#why-would-i-need-to-use-custom-capture-)
 
 ### Available format codes
 
