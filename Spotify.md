@@ -1,8 +1,8 @@
 # Table of Contents
 
-* [Available format codes]()  
-* [Format examples]()  
-* [Specific notes]()  
+* [Available format codes](Spotify#available-format-codes)  
+* [Format examples](Spotify#format-examples)  
+* [Specific notes](Spotify#specific-notes)  
 
 ### Available format codes
 
