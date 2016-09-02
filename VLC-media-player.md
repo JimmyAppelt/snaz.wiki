@@ -1,8 +1,8 @@
 # Table of Contents
 
-* [Available format codes]()  
-* [Format examples]()  
-* [Specific notes]()  
+* [Available format codes](VLC-media-player#available-format-codes)  
+* [Format examples](VLC-media-player#format-examples)  
+* [Specific notes](VLC-media-player#specific-notes)  
 
 ### Available format codes
 
