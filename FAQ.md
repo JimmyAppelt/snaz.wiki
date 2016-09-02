@@ -1,6 +1,7 @@
 # Table of Contents
 
 * [Where do i put bugs and requests?](FAQ#where-do-i-put-bugs-and-requests)
+* [Is there a way how i can ask a quick question?](FAQ#is-there-a-way-how-i-can-ask-a-quick-question)
 * [How do i need to vote for a request that's already being made?](FAQ#how-do-i-need-to-vote-for-a-request-thats-already-being-made)
 * [How can i donate to the Snaz project?](FAQ#how-can-i-donate-to-the-snaz-project)
 * [What do i do if my text files are not updating?](FAQ#what-do-i-do-if-my-text-files-are-not-updating)
@@ -10,6 +11,10 @@
 ## Where do i put bugs and requests?
 
 * The right place to post these is [here](https://github.com/JimmyAppelt/Snaz/issues)
+
+## Is there a way how i can ask a quick question?
+
+* Yes there is! You can join our Discord server ... *(You can join the Discord server by clicking the link in the Snaz menu `Help > Chat (Discord)`* 
 
 ## How do i need to vote for a request that's already being made?
 
