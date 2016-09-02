@@ -32,7 +32,7 @@
 
 ## Where do you recommend installing Snaz?
 
-* We recommend installing Snaz outside the `Program Files`
+* We recommend installing Snaz outside the `Program Files` folder
 
 ## Is or will Snaz be multi language?
 
