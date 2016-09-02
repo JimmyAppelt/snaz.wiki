@@ -2,8 +2,8 @@
 
 # Table of Contents
 
-* [Signature](Time#signature)
-* [Examples](Time#examples)
+* [Signature](Dynamic-Files#signature)
+* [Examples](Dynamic-Files#examples)
 
 ## Signature
 
