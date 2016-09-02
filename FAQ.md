@@ -5,7 +5,7 @@
 * [How can i donate to the Snaz project?](FAQ#how-can-i-donate-to-the-snaz-project)
 * [What do i do if my text files are not updating?](FAQ#what-do-i-do-if-my-text-files-are-not-updating)
 * [Where do you recommend installing Snaz?](FAQ#where-do-you-recommend-installing-snaz)
-* [Is or will Snaz will be multi language?](FAQ#is-or-will-snaz-will-be-multi-language)
+* [Is or will Snaz be multi language?](FAQ#is-or-will-snaz-be-multi-language)
 
 ## Where do i put bugs and requests?
 
@@ -29,6 +29,6 @@
 
 * We recommend installing Snaz outside the `Program Files`
 
-## Is or will Snaz will be multi language?
+## Is or will Snaz be multi language?
 
 * We currently have no plans to make Snaz multi language
