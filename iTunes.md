@@ -1,8 +1,8 @@
 # Table of Contents
 
-* [Available format codes]()  
-* [Format examples]()  
-* [Specific notes]()  
+* [Available format codes](iTunes#available-format-codes)  
+* [Format examples](iTunes#format-examples)  
+* [Specific notes](iTunes#specific-notes)  
 
 ### Available format codes
 
