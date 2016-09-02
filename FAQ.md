@@ -1,6 +1,7 @@
 # Table of Contents
 
 * [Where do i put bugs and requests?](FAQ#where-do-i-put-bugs-and-requests)
+* [How do i need to vote for a request that's already being made?]()
 * [How can i donate to the Snaz project?](FAQ#how-can-i-donate-to-the-snaz-project)
 * [What do i do if my text files are not updating?](FAQ#what-do-i-do-if-my-text-files-are-not-updating)
 * [Where do you recommend installing Snaz?](FAQ#where-do-you-recommend-installing-snaz)
@@ -8,6 +9,10 @@
 ## Where do i put bugs and requests?
 
 * The right place to post these is [here](https://github.com/JimmyAppelt/Snaz/issues)
+
+## How do i need to vote for a request that's already being made?
+
+* You reply to the issue with `+1`, on issue's that are labeled as `vote for this request`
 
 ## How can i donate to the Snaz project?
 
