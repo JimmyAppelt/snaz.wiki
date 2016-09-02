@@ -10,7 +10,7 @@
 
 Name | Content/Outputs
 ------------ | -------------
-Filename | the file and name that will be generated in the `~/DynamicTextFiles` folder
+Filename | the name of the file that will be generated in the `~/DynamicTextFiles` folder
 Path | the path to request the content from 
 Content/Response | the response from the path call
 Type | the type of response you expect, ether `Text` or an `Image` 
