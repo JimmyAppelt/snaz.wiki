@@ -26,7 +26,6 @@ Status | report updates, completed, failed statuses
 
 ```php
 <?php
-$online = false;
 $channel = $_GET['channel'];
 $data = json_decode(@file_get_contents('https://api.twitch.tv/kraken/channels/' . $channel), true);
 $game = $data['game'];
