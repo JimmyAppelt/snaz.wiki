@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. [Cannot Load Counter Name data because an invalid index was read from the registry](#id-section1)
+1. [Cannot Load Counter Name data because an invalid index was read from the registry](Solving-warning-or-error-within-System-Info#cannot-load-counter-name-data-because-an-invalid-index-was-read-from-the-registry)
 
 <div id='id-section1'/>
 ### Cannot Load Counter Name data because an invalid index was read from the registry
