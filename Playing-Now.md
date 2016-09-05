@@ -6,4 +6,4 @@
 
 ## For all players
 
-* [Json data for track info]()
+* [Json data for track info](https://github.com/JimmyAppelt/Snaz/wiki/Now-Playing-Json#json-output)
