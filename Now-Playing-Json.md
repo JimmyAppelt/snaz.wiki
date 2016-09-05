@@ -1,6 +1,6 @@
 # Table of Contents
 
-* [Json output]()
+* [Json output](Now-Playing-Json#json-output)
 
 ## Json output
 
