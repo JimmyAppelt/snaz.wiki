@@ -4,7 +4,7 @@
 
 ## Json output
 
-* A json file will be outputted and available at `~/Data/track-info.json`
+* A json file will be outputted and available at `~/Data/track-info.json` for **all** players
 
 ### Content example
 ```json
