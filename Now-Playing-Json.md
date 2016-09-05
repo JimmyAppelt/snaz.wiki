@@ -1,0 +1,20 @@
+# Table of Contents
+
+* [Json output]()
+
+## Json output
+
+* A json file will be outputted and available at `~/Data/track-info.json`
+
+### Content example
+```json
+{
+  "mediaplayer": "Spotify",
+  "artist": "Bryan Adams",
+  "song": "Summer Of '69",
+  "album": "Reckless (30th Anniversary / Deluxe Edition)",
+  "album_image_path": "D:\\Snaz\\Images\\AlbumImage.png"
+}
+```
+
+![Example](https://cloud.githubusercontent.com/assets/5420393/18254518/ccf86e54-739e-11e6-8624-cd47cfb93491.png)
