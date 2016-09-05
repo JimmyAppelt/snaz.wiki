@@ -1,4 +1,5 @@
 ## Players
+
 * ![Spotify](http://i.imgur.com/L6HZznk.png) [Spotify](https://github.com/JimmyAppelt/Snaz/wiki/Spotify)
 * ![Foobar](http://i.imgur.com/Uzqo4Od.png) [Foobar2000](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000)
 * ![Winamp](http://i.imgur.com/df3h1TP.png) [Winamp](https://github.com/JimmyAppelt/Snaz/wiki/Winamp)
