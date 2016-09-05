@@ -4,6 +4,6 @@
 * ![iTunes](http://i.imgur.com/9aUOoG2.png) [iTunes](https://github.com/JimmyAppelt/Snaz/wiki/iTunes)
 * ![VLC](http://i.imgur.com/ghuNBOU.png) [VLC media player](https://github.com/JimmyAppelt/Snaz/wiki/VLC-media-player)
 
-## Json
+## For all players
 
 * [Json data for track info]()
