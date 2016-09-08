@@ -23,6 +23,8 @@ $viewers peeps watching now | 1423 peeps watching now
 
 # Change - Game / Status
 
+* Before you can use this feature you need to [authenticate](Twitch#authenticate)
+
 ### Custom game
 The file where you can add predefined game names can be found in `~/Data/games-custom.json`
 
