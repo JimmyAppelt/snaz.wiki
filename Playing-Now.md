@@ -6,6 +6,10 @@
 * ![iTunes](http://i.imgur.com/9aUOoG2.png) [iTunes](https://github.com/JimmyAppelt/Snaz/wiki/iTunes)
 * ![VLC](http://i.imgur.com/ghuNBOU.png) [VLC media player](https://github.com/JimmyAppelt/Snaz/wiki/VLC-media-player)
 
-## For all players
+## Note
+
+* Album and album art are query-ed from a database *(will respond with the first match, if any)* for all players except iTunes, you are able to get the album and album art you set within iTunes
+
+## Json file
 
 * [Json data for track info](https://github.com/JimmyAppelt/Snaz/wiki/Now-Playing-Json#json-output)
