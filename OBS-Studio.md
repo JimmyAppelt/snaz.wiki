@@ -12,7 +12,7 @@
 ## Link a Snaz text file
 
 * In the property's of the source **check mark** `Read from file`
-* Press the **Browse** button and select the file you would like to link
+* Press the **browse** button and select the file you would like to link
 
 ![Link](http://i.imgur.com/pLAMcpH.png)
 
