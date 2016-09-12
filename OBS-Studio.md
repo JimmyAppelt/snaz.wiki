@@ -1,9 +1,9 @@
 # Table of Contents
 
-* [How to add a text source]()
+* [Add a text source]()
 * [Link a Snaz text/image file]()
 
-## How to add a text source
+## Add text source
 
 * Press the `+` sign in OBS Studio and select `Text (Free Type 2)`
 
