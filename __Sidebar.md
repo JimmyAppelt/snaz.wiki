@@ -14,7 +14,7 @@
 
 **How to**
 
-* OBS Classic - Soon
+* [OBS Classic](https://github.com/JimmyAppelt/Snaz/wiki/OBS-Classic)
 * [OBS Studio](https://github.com/JimmyAppelt/Snaz/wiki/OBS-Studio)
 
 **Installation**
