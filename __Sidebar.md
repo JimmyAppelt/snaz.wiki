@@ -14,7 +14,7 @@
 
 **How to**
 
-* [OBS Classic - Soon]()
+* OBS Classic - Soon
 * [OBS Studio]()
 
 **Installation**
