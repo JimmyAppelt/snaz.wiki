@@ -1,7 +1,7 @@
 # Table of Contents
 
-* [Add a text source]()
-* [Link a Snaz text/image file]()
+* [Add a text source](OBS-Studio#add-text-source)
+* [Link a Snaz text/image file](OBS-Studio#link-a-snaz-text-file)
 
 ## Add text source
 
