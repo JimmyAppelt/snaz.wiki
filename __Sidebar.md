@@ -12,6 +12,11 @@
 * [Dynamic Files](https://github.com/JimmyAppelt/Snaz/wiki/Dynamic-Files)
 * [Playing Now](https://github.com/JimmyAppelt/Snaz/wiki/Playing-Now)
 
+**How to**
+
+* [OBS Classic - Soon]()
+* [OBS Studio]()
+
 **Installation**
 * [[How to perform a fresh installation]]
 
