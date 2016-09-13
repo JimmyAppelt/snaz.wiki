@@ -17,7 +17,7 @@
 
 ## How do i need to vote for a request that's already have been made?
 
-* You give the reaction emoticon :+1:, on issue's that are labeled as `vote for this request`
+* You give the reaction emoticon :+1:, on issue's that are labeled as `vote for this request` 
 
 ![vote](http://i.imgur.com/CTFk0hI.jpg)
 
