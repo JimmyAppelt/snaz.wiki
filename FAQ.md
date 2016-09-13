@@ -5,7 +5,6 @@
 * [How do i need to vote for a request that's already have been made?](FAQ#how-do-i-need-to-vote-for-a-request-thats-already-have-been-made)
 * [How can i donate to the Snaz project?](FAQ#how-can-i-donate-to-the-snaz-project)
 * [What do i do if my text files are not updating?](FAQ#what-do-i-do-if-my-text-files-are-not-updating)
-* [Where do you recommend installing Snaz?](FAQ#where-do-you-recommend-installing-snaz)
 * [Is or will Snaz be multi language?](FAQ#is-or-will-snaz-be-multi-language)
 
 ## Where do i put bugs and requests?
@@ -31,10 +30,6 @@
 * Check if Snaz has necessary permissions to edit all text files
  * Try running Snaz as `Run as administrator`
  * Don't install Snaz in a `Program Files` directory  
-
-## Where do you recommend installing Snaz?
-
-* We recommend installing Snaz outside the `Program Files` folder
 
 ## Is or will Snaz be multi language?
 
