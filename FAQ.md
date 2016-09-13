@@ -29,8 +29,8 @@
 ## What do i do if my text files are not updating?
 
 * Check if Snaz has necessary permissions to edit all text files
-* Try running Snaz as `Run as administrator`
-* Don't install Snaz in a `Program Files` directory  
+ * Try running Snaz as `Run as administrator`
+ * Don't install Snaz in a `Program Files` directory  
 
 ## Where do you recommend installing Snaz?
 
