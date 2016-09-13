@@ -13,7 +13,8 @@
 
 * In the property's of the source **check mark** `Read from file`
 * Press the **browse** button and select the file you would like to link
-  * *Tip: for good quality text, make the font size very big in the source and scale it down afterwards in the scene)*
+
+> *Tip: for good quality text, make the font size very big in the source and scale it down afterwards in the scene)*
 
 ![Link](http://i.imgur.com/pLAMcpH.png)
 
