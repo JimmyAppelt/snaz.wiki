@@ -30,11 +30,15 @@ $artist - foo - '$song' | Faith No More - foo - 'Easy'
 
 ### Which is the default window title notation of Foobar2000 ?
 
-The default notation `[%album artist% - ]['['%album%[ CD%discnumber%][ #%tracknumber%]']' ]%title%[ '//' %track artist%]`
+The default notation:
+
+* `[%album artist% - ]['['%album%[ CD%discnumber%][ #%tracknumber%]']' ]%title%[ '//' %track artist%]`
 
 ### Which is the Custom Capture window title for Foobar2000 ?
 
-The Custom Capture notation `%title% '♫' %artist% '♫' %track artist%  '♫' %albumartist%`
+The Custom Capture notation:
+
+*  `%title% '♫' %artist% '♫' %track artist%  '♫' %albumartist%`
 
 ### Why would i need to use Custom Capture ?
 
