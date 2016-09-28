@@ -13,3 +13,7 @@
 ## Json file
 
 * [Json data for track info](https://github.com/JimmyAppelt/Snaz/wiki/Now-Playing-Json#json-output)
+
+## Save track information in separate text files
+
+* This option is available in the menu `File > Settings > Playing Now`
