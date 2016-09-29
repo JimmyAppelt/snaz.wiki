@@ -102,7 +102,7 @@ $.fn.extend({
     font-family: Arial, Helvetica, sans-serif;
     font-weight: bold;
     font-size: 80px;
-    color: yellow
+    color: yellow;
 }
 
 #song{
@@ -111,7 +111,7 @@ $.fn.extend({
     color: grey;
 }
 
-#wrapper {
+#wrapper{
     width: 800px;
     margin: 0 auto;
     text-align: left;
