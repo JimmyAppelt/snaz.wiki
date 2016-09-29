@@ -121,3 +121,5 @@ body{
     overflow: hidden;
 }
 ```
+
+![Example](https://cdn.discordapp.com/attachments/125267263690506240/230827395345547274/d582706b34cd68056986bd02ed072485.gif)
