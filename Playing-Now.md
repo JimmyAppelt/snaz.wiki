@@ -14,6 +14,7 @@
 
 * [Json data for track info](https://github.com/JimmyAppelt/Snaz/wiki/Now-Playing-Json#json-output)
 * The directory to output this file can be chosen in the menu `File > Settings > Playing Now`
+* [Example code for dynamic playing now content with the json file](https://github.com/JimmyAppelt/Snaz/wiki/Json---HTML-CSS-JS-(Example))
 
 ## Save track information in separate text files
 
