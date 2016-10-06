@@ -4,7 +4,7 @@
  * [Add a text source in Studio](OBS#add-a-text-source-in-studio)
  * [Link a Snaz text file in Studio](OBS#link-a-snaz-text-file-in-studio)
 * OBS Classic
- * [Add a text source in Classic](OBS-Classic#add-a-text-source-in-classic)
+ * [Add a text source in Classic](OBS#add-a-text-source-in-classic)
  * [Link a Snaz text file in Classic](OBS#link-a-snaz-text-file-in-classic)
 
 ## OBS Studio
