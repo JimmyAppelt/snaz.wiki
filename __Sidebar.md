@@ -14,8 +14,7 @@
 
 **How to**
 
-* [OBS Classic](https://github.com/JimmyAppelt/Snaz/wiki/OBS-Classic)
-* [OBS Studio](https://github.com/JimmyAppelt/Snaz/wiki/OBS-Studio)
+* [OBS](https://github.com/JimmyAppelt/Snaz/wiki/OBS)
 * Any stream software will work if it is able to read files *(feel free to commit information about other players)*
 
 **Installation**
