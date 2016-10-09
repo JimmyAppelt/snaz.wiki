@@ -22,7 +22,7 @@
 
 > *Tip: for good quality text, make the font size very big in the source and scale it down afterwards in the scene)*
 
-![Link](http://i.imgur.com/pLAMcpH.png)
+![Link](https://i.gyazo.com/5ea5db927e7b26cd40e6728496e3b4ac.png
 
 ## OBS Classic
 
