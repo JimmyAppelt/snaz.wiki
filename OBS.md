@@ -11,9 +11,9 @@
 
 ### Add a text source in Studio
 
-* Press the `+` sign in OBS Studio and select `Text (Free Type 2)`
+* Press the `+` sign in OBS Studio and select `Text (GDI+)`
 
-![Source](http://i.imgur.com/tneoDY3.png)
+![Source](https://i.gyazo.com/b63a8578a2f14805a970e8db618f159a.png)
 
 ### Link a Snaz text file in Studio
 
