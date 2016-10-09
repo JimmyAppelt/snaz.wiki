@@ -4,7 +4,7 @@
 
 ## Json output
 
-* A json file will be outputted and available at `~/Data/track-info.json` for **all** players
+* A json file will be outputted and available at `~/Data/track-info.json` for **all** players. This directory can be changed by the user in `File > Settings > Playing Now`
 
 ### Content example
 ```json
