@@ -24,4 +24,4 @@
 ## Save track information in separate text files
 
 * This option is available in the menu `File > Settings > Playing Now`
-  * When enabled, TrackArtist.txt, TrackSong.txt and TrackAlbum.txt will be available
+  * When enabled, TrackArtist.txt, TrackSong.txt and TrackAlbum.txt will be available on the next track
