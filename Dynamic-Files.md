@@ -16,6 +16,8 @@ Status | report updates, completed, failed statuses
 
 ## Examples
 
+> **IMPORTANT: Since August 2016, a Client-Id is required to send request. The examples on this page don't demonstrate that**
+
 ### Text Type
 
 * A file that we will call `Game`
