@@ -14,6 +14,8 @@ $tt | AM/PM
 
 (For $tt to work > enable `Times in Am/Pm($tt)` in the Time module)
 
+![](https://i.gyazo.com/e32e15e89cfe8516ca44bb4678750c79.png)
+
 ## Format examples
 
 Example format | Live output
