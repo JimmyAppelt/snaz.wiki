@@ -1,7 +1,7 @@
 # Table of Contents
 
-* [Duplicate your installation]()
-* [Rename two files]()
+* [Duplicate your installation](Run-two-instances-of-Snaz#1-duplicate-your-installation)
+* [Rename two files](Run-two-instances-of-Snaz#2-rename-two-files)
 
 ### 1. Duplicate your installation
 
