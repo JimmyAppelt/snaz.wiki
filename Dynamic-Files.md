@@ -31,13 +31,11 @@ $channel = $_GET['channel'];
 $data = json_decode(@file_get_contents('https://api.twitch.tv/kraken/channels/' . $channel), true);
 $game = $data['game'];
 
-if($game != null)
-{
+if($game != null){
     echo $game;
     //echo "Game: " . $game;
 }
-else
-{
+else{
     echo " ";
 }
 ?>
