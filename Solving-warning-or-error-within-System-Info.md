@@ -24,5 +24,5 @@ After successfully rebuilt, re-open Snaz and check if same warning occurs. If th
 
 ## Snaz is responding only few frames/sec
 
-In very rare cases, it is observed that the network traffic counter is not picking up your system network card properly. Try disabling the network traffic meter in `File>Settings>System Info`
+In very rare cases, it is observed that the network traffic counter is not picking up your system network card properly. Try disabling the network traffic meter in `File > Settings > System Info`
 
