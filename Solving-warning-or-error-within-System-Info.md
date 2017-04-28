@@ -1,6 +1,7 @@
 # Table of Contents
 
 1. [Cannot Load Counter Name data because an invalid index was read from the registry](Solving-warning-or-error-within-System-Info#cannot-load-counter-name-data-because-an-invalid-index-was-read-from-the-registry)
+2. [Snaz is responding only few frames/sec](Solving-warning-or-error-within-System-Info#cannot-load-counter-name-data-because-an-invalid-index-was-read-from-the-registry)
 
 ## Cannot Load Counter Name data because an invalid index was read from the registry
 
@@ -20,4 +21,8 @@ In case you receive the message `Unable to rebuild performance counter setting f
 * If in directory `system32` move to directory `SysWOW64` *(with cd.. > cd syswow64)* and retry the `lodctr /R` command in this directory
 
 After successfully rebuilt, re-open Snaz and check if same warning occurs. If the same warning occurs, please feel free to open a new issue. 
+
+## Snaz is responding only few frames/sec
+
+In very rare cases, it is observed that the network traffic counter is not picking up your system network card properly. Try disabling the network traffic meter in `File>Settings>System Info`
 
