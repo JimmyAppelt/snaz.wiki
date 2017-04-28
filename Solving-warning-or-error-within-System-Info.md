@@ -1,7 +1,7 @@
 # Table of Contents
 
 1. [Cannot Load Counter Name data because an invalid index was read from the registry](Solving-warning-or-error-within-System-Info#cannot-load-counter-name-data-because-an-invalid-index-was-read-from-the-registry)
-2. [Snaz is responding only few frames/sec](Solving-warning-or-error-within-System-Info#cannot-load-counter-name-data-because-an-invalid-index-was-read-from-the-registry)
+2. [Snaz is responding only few frames/sec](Solving-warning-or-error-within-System-Info#snaz-is-responding-only-few-framessec)
 
 ## Cannot Load Counter Name data because an invalid index was read from the registry
 
