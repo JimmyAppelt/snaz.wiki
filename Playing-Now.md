@@ -1,9 +1,3 @@
-## Spotify Credentials
-
-In order to receive album info and it's art, authentication with the Spotify API is required. (for all players except iTunes) 
-
-* [How do I get my personal Spotify credentials](https://github.com/JimmyAppelt/Snaz/wiki/Spotify-API-credentials)
- 
 ## Local Players
 
 * ![Spotify](http://i.imgur.com/L6HZznk.png) [Spotify](https://github.com/JimmyAppelt/Snaz/wiki/Spotify)
@@ -20,6 +14,12 @@ In order to receive album info and it's art, authentication with the Spotify API
 ## Note
 
 * Album and album art are query-ed from a database *(will respond with the first match, if any)* for all players except iTunes, you are able to get the album and album art you set within iTunes. In order to receive the album art Authentication with the Spotify API is required.
+
+## Spotify Credentials
+
+In order to receive album info and it's art, authentication with the Spotify API is required. (for all players except iTunes) 
+
+* [How do I get my personal Spotify credentials](https://github.com/JimmyAppelt/Snaz/wiki/Spotify-API-credentials)
 
 ## Json file
 
