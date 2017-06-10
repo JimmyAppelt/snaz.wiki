@@ -13,7 +13,7 @@
 
 ## Note
 
-* Album and album art are query-ed from a database *(will respond with the first match, if any)* for all players except iTunes, you are able to get the album and album art you set within iTunes. In order to receive the album art Authentication with the Spotify API is required.
+* Album and album art are query-ed from the Spotify API *(will respond with the first match, if any)* for all players except iTunes, you are able to get the album and album art you set within iTunes. In order to receive the album art Authentication with the Spotify API is required.
 
 ## Spotify Credentials
 
