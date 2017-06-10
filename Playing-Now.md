@@ -1,3 +1,7 @@
+## Spotify Credentials
+
+* [How do I get my personal Spotify credentials](How do I get my personal Spotify credentials)
+ 
 ## Local Players
 
 * ![Spotify](http://i.imgur.com/L6HZznk.png) [Spotify](https://github.com/JimmyAppelt/Snaz/wiki/Spotify)
