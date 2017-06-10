@@ -1,5 +1,7 @@
 ## Spotify Credentials
 
+In order to receive album info and it's art, authentication with the Spotify API is required. (for all players except iTunes) 
+
 * [How do I get my personal Spotify credentials](https://github.com/JimmyAppelt/Snaz/wiki/Spotify-API-credentials)
  
 ## Local Players
