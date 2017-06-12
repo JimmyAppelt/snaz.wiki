@@ -7,8 +7,9 @@
 
 ## Why do I need these
 
-In order to receive album info and it's art, authentication with the Spotify API is required. 
-**(This counts for all players except iTunes)**
+In order to receive album info and it's art for a player, authentication with the Spotify API is required. 
+
+> ### (This counts for all players except iTunes)
 
 ## 1. Browse to the developer section of Spotify and login
 [https://developer.spotify.com/](https://developer.spotify.com/)
