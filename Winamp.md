@@ -23,6 +23,7 @@ $artist - '$song' | Faith No More - 'Easy'
 Artist: $artist Song: $song | Artist: Faith No More Song: Easy
 $artist - '$song' - $album | Faith No More - 'Easy' - Angel Dust
 $artist - foo - '$song' | Faith No More - foo - 'Easy'
+$artist_upper - foo - '$song' | FAITH NO MORE - foo - 'Easy'
 
 ### Specific notes
 
