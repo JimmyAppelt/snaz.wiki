@@ -27,5 +27,5 @@ $artist_upper - foo - '$song' | FAITH NO MORE - foo - 'Easy'
 
 ### Specific notes
 
-* Album and album art are queried from online database.
+* Album and album art are queried from online API and requires [authentication](https://github.com/JimmyAppelt/Snaz/wiki/Spotify-API-credentials).
 * You will only receive correct data from music files not video's (at least at this time)
