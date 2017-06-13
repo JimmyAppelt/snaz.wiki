@@ -10,7 +10,10 @@ Code | Outputs
 ------------ | -------------
 $artist | artist name
 $song | song name
-$album | album name   
+$album | album name
+$artist_upper | ARTIST NAME
+$song_upper | SONG NAME
+$album_upper | ALBUM NAME     
 
 ### Format examples
 
