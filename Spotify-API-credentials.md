@@ -1,9 +1,10 @@
 # Table of Contents
 
 * [Why do I need these credentials](Spotify-API-credentials#why-do-i-need-these)
-* [Browse to the developer section of Spotify and login](Spotify-API-credentials#1-browse-to-the-developer-section-of-spotify-and-login)
-* [Create an app](Spotify-API-credentials#2-create-an-app)
-* [Copy your credentials and paste them in the Snaz settings](Spotify-API-credentials#3-copy-your-credentials-and-paste-them-in-the-snaz-settings)
+* Steps how to
+  * [Browse to the developer section of Spotify and login](Spotify-API-credentials#1-browse-to-the-developer-section-of-spotify-and-login)
+  * [Create an app](Spotify-API-credentials#2-create-an-app)
+  * [Copy your credentials and paste them in the Snaz settings](Spotify-API-credentials#3-copy-your-credentials-and-paste-them-in-the-snaz-settings)
 
 ## Why do I need these
 
