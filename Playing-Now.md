@@ -6,11 +6,6 @@
 * ![iTunes](http://i.imgur.com/9aUOoG2.png) [iTunes](https://github.com/JimmyAppelt/Snaz/wiki/iTunes)
 * ![VLC](http://i.imgur.com/ghuNBOU.png) [VLC media player](https://github.com/JimmyAppelt/Snaz/wiki/VLC-media-player)
 
-## Web Players
-
-* ![Spotify Web Player](http://i.imgur.com/L6HZznk.png) [Spotify Web Player](#) Coming Soon ...
-* ![Deezer Web Player](http://i.imgur.com/ZgMBnwr.png) [Deezer Web Player](#) Coming Soon ...
-
 ## Note
 
 * Album and album art are query-ed from the Spotify API *(will respond with the first match, if any)* for all players except iTunes, you are able to get the album and album art you set within iTunes. In order to receive the album art Authentication with the Spotify API is required.
