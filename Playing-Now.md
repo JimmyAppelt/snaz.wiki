@@ -1,4 +1,4 @@
-## Local Players
+## Local Players (playing now functionality is removed in 1.12.7.0)
 
 * ![Spotify](http://i.imgur.com/L6HZznk.png) [Spotify](https://github.com/JimmyAppelt/Snaz/wiki/Spotify)
 * ![Foobar](http://i.imgur.com/Uzqo4Od.png) [Foobar2000](https://github.com/JimmyAppelt/Snaz/wiki/Foobar2000)
