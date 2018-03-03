@@ -1,4 +1,4 @@
-> (Twitch functionality is removed in 1.12.7.0)
+> **Twitch functionality is removed in 1.12.7.0 !**
 
 # Table of Contents
 
