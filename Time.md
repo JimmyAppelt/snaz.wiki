@@ -1,6 +1,6 @@
 # Table of Contents
 
-* [Available format codes](Time#available-format-codes)
+* [Available format codes](#available-format-codes)
 * [Format examples](Time#format-examples)
 
 ## Available format codes
